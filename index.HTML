@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kabiraj Dhakal | AI Mentor</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#0f172a,#2563eb);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header img{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+    margin-bottom:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+header h1{
+    font-size:40px;
+}
+
+header p{
+    font-size:20px;
+    opacity:.9;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:30px 0;
+}
+
+.card{
+    background:white;
+    margin-bottom:25px;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.card h2{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:20px;
+}
+
+.stat{
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-radius:10px;
+}
+
+.stat h3{
+    font-size:32px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+.skills li,
+.values li,
+.services li{
+    margin-bottom:8px;
+}
+
+.contact a{
+    color:#2563eb;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.contact a:hover{
+    text-decoration:underline;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+#quote{
+    margin-top:15px;
+    color:#2563eb;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="image.jpg" alt="Kabiraj Dhakal">
+    <h1>Kabiraj Dhakal</h1>
+    <p>Your AI Mentor</p>
+    <p>📍 Butwal, Nepal</p>
+
+    <button onclick="showQuote()">Motivate Me</button>
+    <div id="quote"></div>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>About Me</h2>
+
+<p>
+I am <strong>Kabiraj Dhakal</strong>, an AI mentor and educator from
+Butwal, Nepal. I enjoy teaching technology, helping students learn,
+and creating educational content online. My mission is to make learning
+simple, practical, and accessible for everyone.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Achievements</h2>
+
+<div class="grid">
+
+<div class="stat">
+<h3>20K</h3>
+<p>Subscribers</p>
+</div>
+
+<div class="stat">
+<h3>1,976,228+</h3>
+<p>Community Members</p>
+</div>
+
+<div class="stat">
+<h3>2 Years</h3>
+<p>Teaching at Janasewa Secondary School</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>Core Values</h2>
+
+<ul class="values">
+<li>Transparent</li>
+<li>Truth-driven</li>
+<li>Collaborative</li>
+<li>Unpretentious</li>
+<li>Audacious</li>
+<li>Growth-oriented</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Skills</h2>
+
+<ul class="skills">
+<li>Good communication skills</li>
+<li>Problem solving abilities</li>
+<li>Expertise to perform tasks effectively</li>
+<li>Team work and collaboration</li>
+<li>Leadership</li>
+<li>Oral and written communication skills</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Professional Experience</h2>
+
+<ul>
+<li>2 years teaching on YouTube at Education Online TV and BSK Education.</li>
+<li>2 years teaching at Janasewa Secondary School (+2 Management - Computer Science).</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Services</h2>
+
+<ul class="services">
+<li>Graphics Design</li>
+<li>Video Editing</li>
+<li>Photo Editing</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Declaration</h2>
+
+<p>
+I certify that, to the best of my knowledge and belief, the information
+provided above is true and accurate.
+</p>
+
+</div>
+
+<div class="card contact">
+
+<h2>Contact</h2>
+
+<p>📧 <a href="mailto:kabirajdha@gmail.com">kabirajdha@gmail.com</a></p>
+
+<p>📧 <a href="mailto:dearkabiraj45@gmail.com">dearkabiraj45@gmail.com</a></p>
+
+<p>📘 <a href="https://www.facebook.com/kabiraj.dhakal.4" target="_blank">Facebook</a></p>
+
+<p>▶️ <a href="https://www.youtube.com/@EducationOnlineTV" target="_blank">YouTube</a></p>
+
+</div>
+
+</div>
+
+<footer>
+
+<p id="year"></p>
+
+</footer>
+
+<script>
+
+document.getElementById("year").innerHTML =
+"© " + new Date().getFullYear() + " Kabiraj Dhakal | Your AI Mentor";
+
+const quotes=[
+"Learning never stops.",
+"Knowledge grows when shared.",
+"Believe in yourself and keep improving.",
+"Every day is a chance to become better.",
+"Technology empowers those who never stop learning."
+];
+
+function showQuote(){
+    const random=Math.floor(Math.random()*quotes.length);
+    document.getElementById("quote").innerHTML=quotes[random];
+}
+
+</script>
+
+</body>
+</html>
